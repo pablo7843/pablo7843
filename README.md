@@ -30,7 +30,6 @@ $ cat about.txt
 - 🛡️  Currently specializing in Cybersecurity
 - 💻  Passionate about building apps (mobile + web) and breaking things (ethically)
 - 🌍  Based in Valencia, Spain
-- 🔍  Open to work in dev or cybersecurity
 ```
 
 ---
@@ -44,7 +43,6 @@ focus: Cybersecurity + Secure Web/Mobile Dev   [ACTIVE]
 $ ps aux | grep current
 pablo   now   building   secure apps with React, Flutter & Kotlin
 pablo   now   learning   Rust, Vue & offensive security (ethically)
-pablo   now   status     open_to_work
 
 $ echo $MOTTO
 "Build it secure, or don't ship it."
@@ -104,18 +102,12 @@ $ echo $MOTTO
 
 ---
 
-## `> CONNECT --open-to-work`
+## `> CONNECT`
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff41)](https://portfolio-pablo-five.vercel.app/es/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=00ff41)](https://pcliment.is-a.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pabloclimentsanfelix)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pclimentsanfelix@gmail.com)
-
-```
-STATUS: OPEN_TO_WORK
-ROLES:  Web Dev | Mobile Dev | Cybersecurity Analyst
-```
 
 </div>
 
