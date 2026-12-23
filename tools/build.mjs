@@ -171,7 +171,7 @@ const climb = (dur, a, b, y0, y1) => show(move(frames([spr('back'), spr('back', 
 }
 
 // ───────── Expedientes
-[['secdash', 'SECDASH', C.c], ['qr-shield', 'QR SHIELD', C.n], ['starwars', 'STAR WARS NEXUS', C.y], ['oficina-viva', 'OFICINA VIVA', C.p]].forEach(([f, name, c], i, all) => {
+[['secdash', 'SECDASH', C.c], ['qr-shield', 'QR SHIELD', C.n], ['oficina-viva', 'OFICINA VIVA', C.p]].forEach(([f, name, c], i, all) => {
   let o = draw(l => {
     l.box(0, 0, 240, 28, '#357055', '#5da07d', '#22503b').frame(3, 3, 234, 22, '#22503b').r(1, 1, 3, 26, c);
     l.spr('folder', 9, 6, { k: 2 }); l.r(39, 5, tw(name, 2) + 8, 18, C.k).t(name, 43, 9, c, 2);
