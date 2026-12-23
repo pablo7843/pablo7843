@@ -171,13 +171,13 @@ const climb = (dur, a, b, y0, y1) => show(move(frames([spr('back'), spr('back', 
 }
 
 // ───────── Expedientes
-[['secdash', 'SECDASH', C.c], ['qr-shield', 'QR SHIELD', C.n], ['starwars', 'STAR WARS NEXUS', C.y]].forEach(([f, name, c], i) => {
+[['secdash', 'SECDASH', C.c], ['qr-shield', 'QR SHIELD', C.n], ['starwars', 'STAR WARS NEXUS', C.y], ['oficina-viva', 'OFICINA VIVA', C.p]].forEach(([f, name, c], i, all) => {
   let o = draw(l => {
     l.box(0, 0, 240, 28, '#357055', '#5da07d', '#22503b').frame(3, 3, 234, 22, '#22503b').r(1, 1, 3, 26, c);
     l.spr('folder', 9, 6, { k: 2 }); l.r(39, 5, tw(name, 2) + 8, 18, C.k).t(name, 43, 9, c, 2);
     const x = 39 + tw(name, 2) + 14; for (let k = x; k < 194; k += 14) l.r(k, 9, Math.min(11, 194 - k), 3, '#22503b').r(k, 16, Math.min(8, 194 - k), 3, '#22503b'); l.box(200, 6, 33, 16, '#f0ead2', C.w).t(`EV-0${i + 1}`, 205, 11, '#5a3b1a');
   });
-  o += show(draw(l => l.frame(0, 0, 240, 28, C.L).frame(1, 1, 238, 26, c)), 4.5, [[i / 3, (i + 1) / 3]], false);
+  o += show(draw(l => l.frame(0, 0, 240, 28, C.L).frame(1, 1, 238, 26, c)), all.length * 1.5, [[i / all.length, (i + 1) / all.length]], false);
   save('file-' + f, 240, 28, `Evidence 0${i + 1}: ${name}`, o);
 });
 

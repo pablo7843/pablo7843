@@ -51,6 +51,14 @@ They made it past the lasers. **Click a file to declassify it.**
 > `Kotlin` `Jetpack Compose` `Room` `Hilt` · **[Open the code →](https://github.com/pablo7843/StarWarsNexus)**
 
 </details>
+<details>
+<summary><a name="px4"><img src="assets/file-oficina-viva.svg" width="92%" alt="Evidence 04: Oficina viva"></a></summary>
+
+> **A pixel-art office that lives on your desktop** and reacts while you code. It celebrates green tests, despairs at red ones, and lets you review, commit and push your changes.
+>
+> `Rust` `Tauri` `Canvas 2D` · **[Open the code →](https://github.com/pablo7843/oficina-viva)**
+
+</details>
 
 ## `> crack ./vault`
 
