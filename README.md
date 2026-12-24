@@ -17,8 +17,6 @@
 
 I'm **Pablo Climent**, a full-stack developer from Valencia, Spain, specialized in cybersecurity. I build applications and work out how to break them before anyone else does.
 
-- 💼 **By day:** full-stack web developer at **Lotería Manises**, with ASP.NET, C#, SQL Server and IIS
-- 🎮 **A few days a month:** gaming and eSports events with **Omega World Games**
 - 🎓 **Training:** Cybersecurity Specialization, plus higher technician degrees in web (DAW) and cross-platform (DAM) app development
 - 🌱 **Learning:** Rust, Vue.js, Flutter and Dart
 - 🏐 **Off the keyboard:** volleyball, at a high level
