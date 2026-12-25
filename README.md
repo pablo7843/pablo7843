@@ -38,7 +38,7 @@ They made it past the lasers. **Click a file to declassify it.**
 
 > **A QR reader where every code hides a pixel creature.** It shows its fangs when the link is a trap, before you open it. Links are checked on the phone, without an account or a server.
 >
-> `Flutter` `Dart` `Kotlin` · **[Open the code →](https://github.com/pablo7843/qr_shield)**
+> `Flutter` `Dart` `Kotlin` · **[Open the code →](https://github.com/pablo7843/qriatura)**
 
 </details>
 <details>
