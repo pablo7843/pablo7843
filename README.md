@@ -34,11 +34,11 @@ They made it past the lasers. **Click a file to declassify it.**
 
 </details>
 <details>
-<summary><a name="px2"><img src="assets/file-qr-shield.svg" width="92%" alt="Evidence 02: QR Shield"></a></summary>
+<summary><a name="px2"><img src="assets/file-qriatura.svg" width="92%" alt="Evidence 02: QRiatura"></a></summary>
 
-> **QR scanner that spots phishing** before you open the link. It rates every code as safe, suspicious or dangerous.
+> **A QR reader where every code hides a pixel creature.** It shows its fangs when the link is a trap, before you open it. Links are checked on the phone, without an account or a server.
 >
-> `Flutter` `Dart` `Supabase` · **[Open the code →](https://github.com/pablo7843/qr_shield)**
+> `Flutter` `Dart` `Kotlin` · **[Open the code →](https://github.com/pablo7843/qr_shield)**
 
 </details>
 <details>
